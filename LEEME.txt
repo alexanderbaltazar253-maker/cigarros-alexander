@@ -1,0 +1,6 @@
+CIGARROS ALEXANDER - MENÚ DIGITAL
+Abre index.html en un navegador para probar el menú.
+Para publicarlo como página web, sube index.html a un hosting estático (por ejemplo GitHub Pages).
+El botón de WhatsApp prepara el pedido al número 231 162 9728, tomado de las capturas.
+Los productos duplicados entre capturas se incluyeron una sola vez.
+Nota: el producto Marlboro 100 (14 cg) aparece como AGOTADO en las capturas.
